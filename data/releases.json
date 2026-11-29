@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-29T07:44:47Z",
+ "generated_at": "2026-11-29T20:44:09Z",
  "companies": [
   {
    "id": "kantei",
    "name": "首相官邸 新着情報",
    "source_url": "https://www.kantei.go.jp/jp/news/index.html",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
@@ -39,7 +39,7 @@
    "id": "kantei_actions",
    "name": "首相官邸 総理の一日",
    "source_url": "https://www.kantei.go.jp/jp/105/actions/index.html",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
@@ -73,7 +73,7 @@
    "id": "kantei_statement",
    "name": "首相官邸 総理の会見・談話",
    "source_url": "https://www.kantei.go.jp/jp/105/statement/index.html",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
@@ -107,7 +107,7 @@
    "id": "kantei_tyoukanpress",
    "name": "首相官邸 官房長官記者会見",
    "source_url": "https://www.kantei.go.jp/jp/tyoukanpress/index.html",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
@@ -141,7 +141,7 @@
    "id": "cao",
    "name": "内閣府",
    "source_url": "https://www.cao.go.jp/press/houdou.html",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
@@ -175,7 +175,7 @@
    "id": "digital",
    "name": "デジタル庁",
    "source_url": "https://www.digital.go.jp/news",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
@@ -209,33 +209,33 @@
    "id": "fsa",
    "name": "金融庁",
    "source_url": "https://www.fsa.go.jp/news/index.html",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
-     "title": "貸金業関係資料集について掲載しました。",
-     "url": "https://www.fsa.go.jp/status/kasikin/20261126/index.html",
-     "date": "2026-11-26"
+     "title": "無登録で暗号資産交換業を行う者の名称等について更新しました。",
+     "url": "https://www.fsa.go.jp/ordinary/chuui/angoushisan_mutouroku.html",
+     "date": "2026-11-27"
     },
     {
-     "title": "国際関係,金融安定理事会による「グローバルなシステム上重要な銀行（G-SIB）の2026年リスト」を公表しました。",
-     "url": "https://www.fsa.go.jp/inter/fsf/20261126/20261126.html",
-     "date": "2026-11-26"
+     "title": "無登録で暗号資産交換業を行う者（BeyonBank）に対する警告書の発出について公表しました。",
+     "url": "https://www.fsa.go.jp/policy/virtual_currency02/beyonbank_keikokushiryo.pdf",
+     "date": "2026-11-27"
     },
     {
-     "title": "その他,無登録で金融商品取引業を行う者の名称等について更新しました。",
-     "url": "https://www.fsa.go.jp/ordinary/chuui/mutouroku.html",
-     "date": "2026-11-26"
+     "title": "「金融庁関係国家戦略特別区域法第二十六条に規定する政令等規制事業に係る内閣府令の特例に関する措置を定める内閣府令の一部を改正する内閣府令（案）」に対するパブリックコメントの実施について公表しました。",
+     "url": "https://www.fsa.go.jp/news/r8/shouken/20261127/20261127.html",
+     "date": "2026-11-27"
     },
     {
-     "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年11月20日）について掲載しました。",
-     "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261120-1.html",
-     "date": "2026-11-26"
+     "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第４回）の開催について公表しました。",
+     "url": "https://www.fsa.go.jp/news/r8/singi/20261204.html",
+     "date": "2026-11-27"
     },
     {
-     "title": "「トランジション・ファイナンス環境整備検討会」（第15回）の開催について公表しました。",
-     "url": "https://www.fsa.go.jp/news/r8/singi/20261125.html",
-     "date": "2026-11-25"
+     "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年11月24日）について掲載しました。",
+     "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261124-1.html",
+     "date": "2026-11-27"
     }
    ]
   },
@@ -243,7 +243,7 @@
    "id": "soumu",
    "name": "総務省",
    "source_url": "https://www.soumu.go.jp/menu_news/s-news/index.html",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
@@ -277,7 +277,7 @@
    "id": "moj",
    "name": "法務省",
    "source_url": "https://www.moj.go.jp/press_index.html",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
@@ -345,7 +345,7 @@
    "id": "mof",
    "name": "財務省",
    "source_url": "https://www.mof.go.jp/news/index.html",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
@@ -379,7 +379,7 @@
    "id": "mext",
    "name": "文部科学省",
    "source_url": "https://www.mext.go.jp/b_menu/news/index.html",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
@@ -413,7 +413,7 @@
    "id": "mhlw",
    "name": "厚生労働省",
    "source_url": "https://www.mhlw.go.jp/stf/houdou/index.html",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
@@ -447,7 +447,7 @@
    "id": "maff",
    "name": "農林水産省",
    "source_url": "https://www.maff.go.jp/j/press/index.html",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
@@ -481,7 +481,7 @@
    "id": "meti",
    "name": "経済産業省",
    "source_url": "https://www.meti.go.jp/press/index.html",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
@@ -515,7 +515,7 @@
    "id": "mlit",
    "name": "国土交通省",
    "source_url": "https://www.mlit.go.jp/report/press/index.html",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
@@ -549,7 +549,7 @@
    "id": "env",
    "name": "環境省",
    "source_url": "https://www.env.go.jp/press/index.html",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
@@ -583,7 +583,7 @@
    "id": "mod",
    "name": "防衛省",
    "source_url": "https://www.mod.go.jp/j/press/news/index.html",
-   "fetched_at": "2026-11-29T07:44:47Z",
+   "fetched_at": "2026-11-29T20:44:09Z",
    "ok": true,
    "items": [
     {
