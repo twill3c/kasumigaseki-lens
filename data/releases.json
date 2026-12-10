@@ -1,13 +1,18 @@
 {
- "generated_at": "2026-12-09T11:44:48Z",
+ "generated_at": "2026-12-10T03:24:05Z",
  "companies": [
   {
    "id": "kantei",
    "name": "首相官邸 新着情報",
    "source_url": "https://www.kantei.go.jp/jp/news/index.html",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
+    {
+     "title": "セミコン・ジャパン２０２６　高市総理ビデオメッセージ",
+     "url": "https://www.kantei.go.jp/jp/105/discourse/20261210message.html",
+     "date": "2026-12-10"
+    },
     {
      "title": "北朝鮮による弾道ミサイル発射事案に係る関連情報について",
      "url": "https://www.kantei.go.jp/index-jnews.rdf",
@@ -27,11 +32,6 @@
      "title": "ＧＺＥＲＯサミット　高市総理ビデオメッセージ",
      "url": "https://www.kantei.go.jp/jp/105/discourse/20261208message.html",
      "date": "2026-12-09"
-    },
-    {
-     "title": "高市総理は第１１回日本成長戦略会議を開催しました",
-     "url": "https://www.kantei.go.jp/jp/105/actions/202612/08seichyou.html",
-     "date": "2026-12-09"
     }
    ]
   },
@@ -39,7 +39,7 @@
    "id": "kantei_actions",
    "name": "首相官邸 総理の一日",
    "source_url": "https://www.kantei.go.jp/jp/105/actions/index.html",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
     {
@@ -73,9 +73,14 @@
    "id": "kantei_statement",
    "name": "首相官邸 総理の会見・談話",
    "source_url": "https://www.kantei.go.jp/jp/105/statement/index.html",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
+    {
+     "title": "セミコン・ジャパン２０２６ 高市総理ビデオメッセージ",
+     "url": "https://www.kantei.go.jp/jp/105/discourse/20261210message.html",
+     "date": "2026-12-10"
+    },
     {
      "title": "北朝鮮からの弾道ミサイルの可能性があるものの発射に関する総理指示（１６：３１）",
      "url": "https://www.kantei.go.jp/jp/105/discourse/20261209shiji.html",
@@ -95,11 +100,6 @@
      "title": "アジア・アフリカ・アラブ５５総会 高市総理ビデオメッセージ",
      "url": "https://www.kantei.go.jp/jp/105/discourse/20261201message02.html",
      "date": "2026-12-01"
-    },
-    {
-     "title": "ウクライナに関する有志連合首脳会合に際する高市内閣総理大臣書面メッセージ",
-     "url": "https://www.kantei.go.jp/jp/105/discourse/20261120message.html",
-     "date": "2026-11-20"
     }
    ]
   },
@@ -107,9 +107,14 @@
    "id": "kantei_tyoukanpress",
    "name": "首相官邸 官房長官記者会見",
    "source_url": "https://www.kantei.go.jp/jp/tyoukanpress/index.html",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
+    {
+     "title": "午前 冒頭発言なし",
+     "url": "https://www.kantei.go.jp/jp/tyoukanpress/202612/10_a.html",
+     "date": "2026-12-10"
+    },
     {
      "title": "午前 冒頭発言なし",
      "url": "https://www.kantei.go.jp/jp/tyoukanpress/202612/9_a.html",
@@ -129,11 +134,6 @@
      "title": "午後 冒頭発言なし",
      "url": "https://www.kantei.go.jp/jp/tyoukanpress/202612/8_p.html",
      "date": "2026-12-08"
-    },
-    {
-     "title": "午前 冒頭発言なし",
-     "url": "https://www.kantei.go.jp/jp/tyoukanpress/202612/7_a.html",
-     "date": "2026-12-07"
     }
    ]
   },
@@ -141,9 +141,14 @@
    "id": "cao",
    "name": "内閣府",
    "source_url": "https://www.cao.go.jp/press/houdou.html",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
+    {
+     "title": "法人企業景気予測調査（令和8年10-12月期）",
+     "url": "https://www.esri.cao.go.jp/jp/stat/hojin/menu_hojin.html",
+     "date": "2026-12-10"
+    },
     {
      "title": "第503回消費者委員会本会議【12月8日開催】",
      "url": "https://www.cao.go.jp/consumer/iinkai/2026/503/shiryou/index.html",
@@ -163,11 +168,6 @@
      "title": "2025年度（令和7年度）国民経済計算年次推計（支出側系列等）",
      "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/gaiyou/gaiyou_top.html",
      "date": "2026-12-08"
-    },
-    {
-     "title": "景気動向指数（令和8年10月分速報）",
-     "url": "https://www.esri.cao.go.jp/jp/stat/di/di.html",
-     "date": "2026-12-07"
     }
    ]
   },
@@ -175,7 +175,7 @@
    "id": "digital",
    "name": "デジタル庁",
    "source_url": "https://www.digital.go.jp/news",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
     {
@@ -209,33 +209,33 @@
    "id": "fsa",
    "name": "金融庁",
    "source_url": "https://www.fsa.go.jp/news/index.html",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
     {
-     "title": "国際関係,バーゼル銀行監督委員会による市中協議文書「技術的改訂―各種の技術的改訂」について公表しました。",
-     "url": "https://www.fsa.go.jp/inter/bis/20261207/20261207.html",
-     "date": "2026-12-07"
+     "title": "その他,北朝鮮人権侵害問題啓発週間（12月10日～12月16日）について公表しました。",
+     "url": "https://www.fsa.go.jp/common/20251204.html",
+     "date": "2026-12-10"
     },
     {
-     "title": "採用,職員を募集しています。（金融機関のシステムリスクに関する企画業務等に従事する職員）",
-     "url": "https://www.fsa.go.jp/common/recruit/r8/ginnsyou-15/ginnsyou-15.html",
-     "date": "2026-12-07"
+     "title": "金融審議会「保険制度ワーキング・グループ」（第３回）議事次第について公表しました。",
+     "url": "https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/gijishidai/20261209.html",
+     "date": "2026-12-08"
     },
     {
-     "title": "採用,職員を募集しています。（金融機関のシステムリスクに関する企画業務等に従事する専門調査員（非常勤職員））",
-     "url": "https://www.fsa.go.jp/common/recruit/r8/ginnsyou-16/ginnsyou-16.html",
-     "date": "2026-12-07"
+     "title": "国際関係,バーゼル銀行監督委員会によるプレス・リリースについて公表しました。",
+     "url": "https://www.fsa.go.jp/inter/bis/20261208/20261208.html",
+     "date": "2026-12-08"
     },
     {
-     "title": "企業会計審議会第３回サステナビリティ情報保証部会議事録について掲載しました。",
-     "url": "https://www.fsa.go.jp/singi/singi_kigyou/gijiroku/hoshou/20261029.html",
-     "date": "2026-12-04"
+     "title": "その他,「海外における再保険キャプティブ制度に関する調査」報告書について公表しました。",
+     "url": "https://www.fsa.go.jp/common/about/research/20261208/20261208.html",
+     "date": "2026-12-08"
     },
     {
-     "title": "企業会計審議会総会の開催について掲載しました。",
-     "url": "https://www.fsa.go.jp/news/r8/singi/20261211.html",
-     "date": "2026-12-04"
+     "title": "「自己資本比率規制（第１の柱・第３の柱）に関する告示の一部改正（案）」について公表しました。",
+     "url": "https://www.fsa.go.jp/news/r8/ginkou/20261208.html",
+     "date": "2026-12-08"
     }
    ]
   },
@@ -243,32 +243,32 @@
    "id": "soumu",
    "name": "総務省",
    "source_url": "https://www.soumu.go.jp/menu_news/s-news/index.html",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
     {
+     "title": "令和8年度地方財政審議会（10月20日）議事要旨",
+     "url": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00989.html",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "「今後目指すべき地方財政の姿と令和9年度の地方財政への対応等についての意見」の提出",
+     "url": "https://www.soumu.go.jp/menu_news/s-news/01zaisei02_02000429.html",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "毎年12月10日から16日は北朝鮮人権侵害問題啓発週間です。（内閣官房拉致問題対策本部事務局）",
+     "url": "https://www.soumu.go.jp/menu_kyotsuu/important/kinkyu02_000689.html",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "政策統括官（恩給担当）恩給管理官室総務担当 非常勤職員採用情報",
+     "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02onkyu01_02000114.html",
+     "date": "2026-12-09"
+    },
+    {
      "title": "情報通信審議会　情報通信政策部会　放送政策委員会（第7回）",
      "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/housou_seisaku/02ryutsu07_04000606.html",
-     "date": "2026-12-09"
-    },
-    {
-     "title": "電気通信事業報告規則の一部を改正する省令案に対する意見募集",
-     "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban03_02001033.html",
-     "date": "2026-12-09"
-    },
-    {
-     "title": "「第11回JET地域国際化塾」の開催",
-     "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei05_02000258.html",
-     "date": "2026-12-09"
-    },
-    {
-     "title": "太平洋島嶼国向けデジタルインフラ研修の開催結果",
-     "url": "https://www.soumu.go.jp/menu_news/s-news/01tsushin07_02000009.html",
-     "date": "2026-12-09"
-    },
-    {
-     "title": "電気通信紛争処理委員会（第266回）",
-     "url": "https://www.soumu.go.jp/main_sosiki/hunso/case/iinkai/02shingi02_04000289.html",
      "date": "2026-12-09"
     }
    ]
@@ -277,7 +277,7 @@
    "id": "moj",
    "name": "法務省",
    "source_url": "https://www.moj.go.jp/press_index.html",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
     {
@@ -345,33 +345,33 @@
    "id": "mof",
    "name": "財務省",
    "source_url": "https://www.mof.go.jp/news/index.html",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
     {
-     "title": "国庫短期証券（第1424回）の入札結果",
-     "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261209.htm",
-     "date": "2026-12-09"
+     "title": "5年利付国債（第190回）の入札発行（令和8年12月10日入札）",
+     "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261210.htm",
+     "date": "2026-12-10"
     },
     {
-     "title": "関税・外国為替等審議会　関税分科会（令和8年11月6日開催）議事録",
-     "url": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261106.html",
-     "date": "2026-12-09"
+     "title": "20年利付国債（12月債）の発行予定額等（令和8年12月10日公表）",
+     "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm",
+     "date": "2026-12-10"
     },
     {
-     "title": "国庫短期証券（第1426回）の発行予定額等",
-     "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261209.htm",
-     "date": "2026-12-09"
+     "title": "国庫短期証券（第1427回）の発行予定額等",
+     "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261210.htm",
+     "date": "2026-12-10"
     },
     {
-     "title": "国庫短期証券（第1424回）の入札発行",
-     "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261209.htm",
-     "date": "2026-12-09"
+     "title": "国債金利情報(令和8年12月9日)",
+     "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+     "date": "2026-12-10"
     },
     {
-     "title": "企画官級ポストの公募について（国際局為替市場課資金管理専門官）",
-     "url": "https://www.mof.go.jp/about_mof/recruit/mof/20261201151457.html",
-     "date": "2026-12-09"
+     "title": "法人企業景気予測調査時系列データ(BSI項目)",
+     "url": "https://www.mof.go.jp/insideLink/20261209114158.html",
+     "date": "2026-12-10"
     }
    ]
   },
@@ -379,9 +379,24 @@
    "id": "mext",
    "name": "文部科学省",
    "source_url": "https://www.mext.go.jp/b_menu/news/index.html",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
+    {
+     "title": "「災害の軽減に貢献するための地震火山観測研究計画（第3次）」令和7年度年次報告（成果の概要）",
+     "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu6/sonota/1411530_00008.htm",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "2026年11月の地震活動の評価を公表しました（地震調査研究推進本部地震調査委員会）",
+     "url": "https://www.mext.go.jp/a_menu/kaihatu/jishin/mext_00315.html",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "「学校給食衛生管理基準」の在り方に関する有識者会議(第7回)配布資料",
+     "url": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/205/giji_list/mext_00011.html",
+     "date": "2026-12-10"
+    },
     {
      "title": "生命科学・医学系研究等における個人情報の取扱い等に関する合同会議第2タスクフォース（第1回） 配付資料を掲載しました",
      "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu1/028/giji_list/mext_00038.html",
@@ -391,21 +406,6 @@
      "title": "業務説明会・職員訪問",
      "url": "https://www.mext.go.jp/b_menu/saiyou/sougoujimu/setumei/1421199_00009.htm",
      "date": "2026-12-09"
-    },
-    {
-     "title": "地震火山観測研究計画部会（第69回）の開催について",
-     "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu6/kaisai/1416111_00071.htm",
-     "date": "2026-12-09"
-    },
-    {
-     "title": "通信教育の適正な実施・運営の確保のための基本的な指針等に関する検討会議(第4回)の配付資料を追加掲載しました",
-     "url": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/211/siryo/mext_00006.html",
-     "date": "2026-12-09"
-    },
-    {
-     "title": "文部科学省初等中等教育局　非常勤職員（期間業務職員）採用のお知らせ（令和9年2月1日採用）",
-     "url": "https://www.mext.go.jp/b_menu/saiyou/hijyoukin/1422427_00027.html",
-     "date": "2026-12-09"
     }
    ]
   },
@@ -413,33 +413,33 @@
    "id": "mhlw",
    "name": "厚生労働省",
    "source_url": "https://www.mhlw.go.jp/stf/houdou/index.html",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
     {
-     "title": "第１回検討小委員会 資料",
-     "url": "https://www.mhlw.go.jp/stf/newpage_77929.html",
-     "date": "2026-12-09"
+     "title": "採用情報（期間業務職員（人材開発統括官）)募集情報",
+     "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-jinzaikaihatsutoukatsukan04.html",
+     "date": "2026-12-10"
     },
     {
-     "title": "第24回匿名介護情報等の提供に関する専門委員会",
-     "url": "https://www.mhlw.go.jp/stf/newpage_77940.html",
-     "date": "2026-12-09"
+     "title": "食肉検査等情報還元調査",
+     "url": "https://www.mhlw.go.jp/toukei/list/113-1-seigo.html",
+     "date": "2026-12-10"
     },
     {
-     "title": "ソロモン諸島戦没者遺骨引渡式の開催（令和８年12月）",
-     "url": "https://www.mhlw.go.jp/stf/newpage_77896.html",
-     "date": "2026-12-09"
+     "title": "WEBマガジン「厚生労働」（特集[薬の適正使用]ほか更新）",
+     "url": "https://www.mhlw.go.jp/web_magazine/",
+     "date": "2026-12-10"
     },
     {
-     "title": "第141社会保障審議会介護保険部会の開催について",
-     "url": "https://www.mhlw.go.jp/stf/newpage_77886.html",
-     "date": "2026-12-09"
+     "title": "採用情報（任期付職員（高齢者住居福祉専門官又は主査）募集情報）",
+     "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-koureisyajyuukyofukushisenmonkan.html",
+     "date": "2026-12-10"
     },
     {
-     "title": "第279回社会保障審議会介護給付費分科会（Web会議）を開催します",
-     "url": "https://www.mhlw.go.jp/stf/newpage_77815.html",
-     "date": "2026-12-09"
+     "title": "「生涯現役地域づくり環境整備事業（令和８年度開始分・第２次募集）」の実施団体候補を決定",
+     "url": "https://www.mhlw.go.jp/stf/newpage_77428.html",
+     "date": "2026-12-10"
     }
    ]
   },
@@ -447,7 +447,7 @@
    "id": "maff",
    "name": "農林水産省",
    "source_url": "https://www.maff.go.jp/j/press/index.html",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
     {
@@ -481,9 +481,19 @@
    "id": "meti",
    "name": "経済産業省",
    "source_url": "https://www.meti.go.jp/press/index.html",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
+    {
+     "title": "［都市ガス］神奈川県内で一酸化炭素中毒事故（軽症1名）が発生しました",
+     "url": "https://www.meti.go.jp/press/2026/12/20261210001.html",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "赤澤経済産業大臣がG7重要鉱物閣僚会合（オンライン）に出席しました",
+     "url": "https://www.meti.go.jp/press/2026/12/20261209004.html",
+     "date": "2026-12-09"
+    },
     {
      "title": "AX銘柄、AXセレクションを創設し、調査項目を公表します",
      "url": "https://www.meti.go.jp/press/2026/12/20261209003.html",
@@ -498,16 +508,6 @@
      "title": "東京電力福島第一原子力発電所の廃炉・汚染水・処理水対策において顕著な功績をあげた作業チームに対して感謝状を授与します",
      "url": "https://www.meti.go.jp/press/2026/12/20261209001.html",
      "date": "2026-12-09"
-    },
-    {
-     "title": "第四回日ポーランド政府間協議を開催しました",
-     "url": "https://www.meti.go.jp/press/2026/12/20261208002.html",
-     "date": "2026-12-08"
-    },
-    {
-     "title": "荒井経済産業審議官がカザフスタン共和国及びアゼルバイジャン共和国に出張しました",
-     "url": "https://www.meti.go.jp/press/2026/12/20261208007.html",
-     "date": "2026-12-08"
     }
    ]
   },
@@ -515,7 +515,7 @@
    "id": "mlit",
    "name": "国土交通省",
    "source_url": "https://www.mlit.go.jp/report/press/index.html",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
     {
@@ -549,7 +549,7 @@
    "id": "env",
    "name": "環境省",
    "source_url": "https://www.env.go.jp/press/index.html",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
     {
@@ -583,7 +583,7 @@
    "id": "mod",
    "name": "防衛省",
    "source_url": "https://www.mod.go.jp/j/press/news/index.html",
-   "fetched_at": "2026-12-09T11:44:48Z",
+   "fetched_at": "2026-12-10T03:24:05Z",
    "ok": true,
    "items": [
     {
