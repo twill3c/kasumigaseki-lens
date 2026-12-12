@@ -1,13 +1,23 @@
 {
- "generated_at": "2026-12-11T15:27:50Z",
+ "generated_at": "2026-12-12T09:48:01Z",
  "companies": [
   {
    "id": "kantei",
    "name": "首相官邸 新着情報",
    "source_url": "https://www.kantei.go.jp/jp/news/index.html",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
+    {
+     "title": "高市総理は｢安保関連三文書策定｣に向けた今後の対応についての会見を行いました",
+     "url": "https://www.kantei.go.jp/jp/105/actions/202612/11kaiken.html",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "高市総理は｢安保関連三文書策定｣に向けた今後の対応についての会見を行いました",
+     "url": "https://www.kantei.go.jp/jp/105/statement/2026/1211kaiken.html",
+     "date": "2026-12-12"
+    },
     {
      "title": "高市総理大臣発ガディ・アイゼンコット・イスラエル首相宛祝辞の発出",
      "url": "https://www.kantei.go.jp/jp/105/discourse/20261211message2.html",
@@ -22,16 +32,6 @@
      "title": "クリステション・スウェーデン首相に対する高市総理大臣からの祝意の伝達",
      "url": "https://www.kantei.go.jp/jp/105/discourse/20261211message.html",
      "date": "2026-12-12"
-    },
-    {
-     "title": "閣議の概要について（尾﨑正直内閣官房副長官）",
-     "url": "https://www.kantei.go.jp/jp/tyoukanpress/202612/11_a.html",
-     "date": "2026-12-11"
-    },
-    {
-     "title": "高市総理はロシアにおける邦人拘束事案についての会見を行いました",
-     "url": "https://www.kantei.go.jp/jp/105/statement/2026/1210kaiken.html",
-     "date": "2026-12-11"
     }
    ]
   },
@@ -39,9 +39,14 @@
    "id": "kantei_actions",
    "name": "首相官邸 総理の一日",
    "source_url": "https://www.kantei.go.jp/jp/105/actions/index.html",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
+    {
+     "title": "｢安保関連三文書策定｣に向けた今後の対応についての会見",
+     "url": "https://www.kantei.go.jp/jp/105/actions/202612/11kaiken.html",
+     "date": "2026-12-11"
+    },
     {
      "title": "総合的な国力から安全保障を考える有識者会議",
      "url": "https://www.kantei.go.jp/jp/105/actions/202612/11sougouanzenhosyou.html",
@@ -61,11 +66,6 @@
      "title": "自由民主党・安全保障調査会長等との面会",
      "url": "https://www.kantei.go.jp/jp/105/actions/202612/10menkai.html",
      "date": "2026-12-10"
-    },
-    {
-     "title": "日本維新の会・介護報酬に関する提言申入れ",
-     "url": "https://www.kantei.go.jp/jp/105/actions/202612/10teigen.html",
-     "date": "2026-12-10"
     }
    ]
   },
@@ -73,9 +73,14 @@
    "id": "kantei_statement",
    "name": "首相官邸 総理の会見・談話",
    "source_url": "https://www.kantei.go.jp/jp/105/statement/index.html",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
+    {
+     "title": "｢安保関連三文書策定｣に向けた今後の対応についての会見",
+     "url": "https://www.kantei.go.jp/jp/105/statement/2026/1211kaiken.html",
+     "date": "2026-12-11"
+    },
     {
      "title": "高市総理大臣発ガディ・アイゼンコット・イスラエル首相宛祝辞の発出",
      "url": "https://www.kantei.go.jp/jp/105/discourse/20261211message2.html",
@@ -95,11 +100,6 @@
      "title": "北朝鮮からの弾道ミサイルの可能性があるものの発射に関する総理指示（１６：09）",
      "url": "https://www.kantei.go.jp/jp/105/discourse/20261210shiji.html",
      "date": "2026-12-10"
-    },
-    {
-     "title": "セミコン・ジャパン２０２６ 高市総理ビデオメッセージ",
-     "url": "https://www.kantei.go.jp/jp/105/discourse/20261210message.html",
-     "date": "2026-12-10"
     }
    ]
   },
@@ -107,7 +107,7 @@
    "id": "kantei_tyoukanpress",
    "name": "首相官邸 官房長官記者会見",
    "source_url": "https://www.kantei.go.jp/jp/tyoukanpress/index.html",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
     {
@@ -141,7 +141,7 @@
    "id": "cao",
    "name": "内閣府",
    "source_url": "https://www.cao.go.jp/press/houdou.html",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
     {
@@ -175,7 +175,7 @@
    "id": "digital",
    "name": "デジタル庁",
    "source_url": "https://www.digital.go.jp/news",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
     {
@@ -209,7 +209,7 @@
    "id": "fsa",
    "name": "金融庁",
    "source_url": "https://www.fsa.go.jp/news/index.html",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
     {
@@ -243,13 +243,18 @@
    "id": "soumu",
    "name": "総務省",
    "source_url": "https://www.soumu.go.jp/menu_news/s-news/index.html",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
     {
      "title": "「AIによるリスク」の検討ワーキンググループ（第4回）",
      "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02tsushin06_04000150.html",
      "date": "2026-12-15"
+    },
+    {
+     "title": "令和8年度地方財政審議会（10月27日）議事要旨",
+     "url": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00990.html",
+     "date": "2026-12-12"
     },
     {
      "title": "情報通信法学研究会通信法分科会(令和8年度第1回)",
@@ -265,11 +270,6 @@
      "title": "太陽光発電設備等の導入に関する調査　＜勧告に対する改善措置状況（2回目のフォローアップ）＞",
      "url": "https://www.soumu.go.jp/menu_news/s-news/hyouka_261211000194240.html",
      "date": "2026-12-11"
-    },
-    {
-     "title": "情報公開・個人情報保護審査会事務局総務課総務係 非常勤職員採用情報",
-     "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02shingi03_02000018.html",
-     "date": "2026-12-11"
     }
    ]
   },
@@ -277,7 +277,7 @@
    "id": "moj",
    "name": "法務省",
    "source_url": "https://www.moj.go.jp/press_index.html",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
     {
@@ -345,9 +345,19 @@
    "id": "mof",
    "name": "財務省",
    "source_url": "https://www.mof.go.jp/news/index.html",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
+    {
+     "title": "片山大臣と南アフリカ共和国のゴドングワナ財務大臣との面会（令和8年12月12日（土））",
+     "url": "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211155009.html",
+     "date": "2026-12-12"
+    },
+    {
+     "title": "片山大臣と世界銀行ドナフー専務理事との面会（令和8年12月12日（土））",
+     "url": "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211150851.html",
+     "date": "2026-12-12"
+    },
     {
      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月11日(金曜日))",
      "url": "https://www.mof.go.jp/public_relations/conference/my20261211.html",
@@ -362,16 +372,6 @@
      "title": "「AI時代の人材・組織開発に関するワークショップ」第２回会合を開催しました",
      "url": "https://www.mof.go.jp/insideLink/20261211134815.html",
      "date": "2026-12-11"
-    },
-    {
-     "title": "国庫短期証券（第1425回）の入札結果",
-     "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261211.htm",
-     "date": "2026-12-11"
-    },
-    {
-     "title": "法人企業景気予測調査　財務局等別主要データを掲載しました",
-     "url": "https://www.mof.go.jp/insideLink/20261210151123.html",
-     "date": "2026-12-11"
     }
    ]
   },
@@ -379,7 +379,7 @@
    "id": "mext",
    "name": "文部科学省",
    "source_url": "https://www.mext.go.jp/b_menu/news/index.html",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
     {
@@ -413,9 +413,14 @@
    "id": "mhlw",
    "name": "厚生労働省",
    "source_url": "https://www.mhlw.go.jp/stf/houdou/index.html",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
+    {
+     "title": "日本からCEPI（セピ）に対する新たな拠出について",
+     "url": "https://www.mhlw.go.jp/stf/newpage_78018.html",
+     "date": "2026-12-12"
+    },
     {
      "title": "第34回キャリアコンサルタント登録制度等に関する検討会（会議資料）",
      "url": "https://www.mhlw.go.jp/stf/newpage_78020.html",
@@ -435,11 +440,6 @@
      "title": "第80回厚生科学審議会予防接種・ワクチン分科会予防接種基本方針部会の開催について",
      "url": "https://www.mhlw.go.jp/stf/newpage_77411.html",
      "date": "2026-12-11"
-    },
-    {
-     "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
-     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html",
-     "date": "2026-12-11"
     }
    ]
   },
@@ -447,7 +447,7 @@
    "id": "maff",
    "name": "農林水産省",
    "source_url": "https://www.maff.go.jp/j/press/index.html",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
     {
@@ -481,7 +481,7 @@
    "id": "meti",
    "name": "経済産業省",
    "source_url": "https://www.meti.go.jp/press/index.html",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
     {
@@ -515,7 +515,7 @@
    "id": "mlit",
    "name": "国土交通省",
    "source_url": "https://www.mlit.go.jp/report/press/index.html",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
     {
@@ -549,7 +549,7 @@
    "id": "env",
    "name": "環境省",
    "source_url": "https://www.env.go.jp/press/index.html",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
     {
@@ -583,7 +583,7 @@
    "id": "mod",
    "name": "防衛省",
    "source_url": "https://www.mod.go.jp/j/press/news/index.html",
-   "fetched_at": "2026-12-11T15:27:50Z",
+   "fetched_at": "2026-12-12T09:48:01Z",
    "ok": true,
    "items": [
     {
