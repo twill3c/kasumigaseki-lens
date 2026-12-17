@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-17T13:33:02Z",
+ "generated_at": "2026-12-17T22:18:30Z",
  "companies": [
   {
    "id": "kantei",
    "name": "首相官邸 新着情報",
    "source_url": "https://www.kantei.go.jp/jp/news/index.html",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
     {
@@ -39,7 +39,7 @@
    "id": "kantei_actions",
    "name": "首相官邸 総理の一日",
    "source_url": "https://www.kantei.go.jp/jp/105/actions/index.html",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
     {
@@ -73,7 +73,7 @@
    "id": "kantei_statement",
    "name": "首相官邸 総理の会見・談話",
    "source_url": "https://www.kantei.go.jp/jp/105/statement/index.html",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
     {
@@ -107,7 +107,7 @@
    "id": "kantei_tyoukanpress",
    "name": "首相官邸 官房長官記者会見",
    "source_url": "https://www.kantei.go.jp/jp/tyoukanpress/index.html",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
     {
@@ -141,7 +141,7 @@
    "id": "cao",
    "name": "内閣府",
    "source_url": "https://www.cao.go.jp/press/houdou.html",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
     {
@@ -175,7 +175,7 @@
    "id": "digital",
    "name": "デジタル庁",
    "source_url": "https://www.digital.go.jp/news",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
     {
@@ -209,7 +209,7 @@
    "id": "fsa",
    "name": "金融庁",
    "source_url": "https://www.fsa.go.jp/news/index.html",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
     {
@@ -243,7 +243,7 @@
    "id": "soumu",
    "name": "総務省",
    "source_url": "https://www.soumu.go.jp/menu_news/s-news/index.html",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
     {
@@ -277,7 +277,7 @@
    "id": "moj",
    "name": "法務省",
    "source_url": "https://www.moj.go.jp/press_index.html",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
     {
@@ -345,7 +345,7 @@
    "id": "mof",
    "name": "財務省",
    "source_url": "https://www.mof.go.jp/news/index.html",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
     {
@@ -379,9 +379,19 @@
    "id": "mext",
    "name": "文部科学省",
    "source_url": "https://www.mext.go.jp/b_menu/news/index.html",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
+    {
+     "title": "令和9年度技術士第二次試験の実施について",
+     "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu7/toushin/1413547_00010.htm",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "令和9年度技術士第一次試験の実施について",
+     "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu7/toushin/1413549_00011.htm",
+     "date": "2026-12-18"
+    },
     {
      "title": "地震火山観測研究計画部会（第69回） 配付資料",
      "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu6/008/siryo/mext_00043.html",
@@ -396,16 +406,6 @@
      "title": "第13期科学技術・学術審議会国際戦略委員会（第10回）の開催について",
      "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu34/_00011.html",
      "date": "2026-12-17"
-    },
-    {
-     "title": "中央教育審議会教育振興基本計画部会（第3回）の開催について",
-     "url": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo18/kaisai/mext_00003.html",
-     "date": "2026-12-17"
-    },
-    {
-     "title": "短期大学の設置者変更の認可の諮問について",
-     "url": "https://www.mext.go.jp/b_menu/shingi/daigaku/toushin/attach/1415259_00016.htm",
-     "date": "2026-12-16"
     }
    ]
   },
@@ -413,7 +413,7 @@
    "id": "mhlw",
    "name": "厚生労働省",
    "source_url": "https://www.mhlw.go.jp/stf/houdou/index.html",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
     {
@@ -447,7 +447,7 @@
    "id": "maff",
    "name": "農林水産省",
    "source_url": "https://www.maff.go.jp/j/press/index.html",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
     {
@@ -481,7 +481,7 @@
    "id": "meti",
    "name": "経済産業省",
    "source_url": "https://www.meti.go.jp/press/index.html",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
     {
@@ -515,7 +515,7 @@
    "id": "mlit",
    "name": "国土交通省",
    "source_url": "https://www.mlit.go.jp/report/press/index.html",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
     {
@@ -549,7 +549,7 @@
    "id": "env",
    "name": "環境省",
    "source_url": "https://www.env.go.jp/press/index.html",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
     {
@@ -583,7 +583,7 @@
    "id": "mod",
    "name": "防衛省",
    "source_url": "https://www.mod.go.jp/j/press/news/index.html",
-   "fetched_at": "2026-12-17T13:33:02Z",
+   "fetched_at": "2026-12-17T22:18:30Z",
    "ok": true,
    "items": [
     {
