@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-22T14:25:32Z",
+ "generated_at": "2026-12-22T23:23:05Z",
  "companies": [
   {
    "id": "kantei",
    "name": "首相官邸 新着情報",
    "source_url": "https://www.kantei.go.jp/jp/news/index.html",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
@@ -39,7 +39,7 @@
    "id": "kantei_actions",
    "name": "首相官邸 総理の一日",
    "source_url": "https://www.kantei.go.jp/jp/105/actions/index.html",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
@@ -73,7 +73,7 @@
    "id": "kantei_statement",
    "name": "首相官邸 総理の会見・談話",
    "source_url": "https://www.kantei.go.jp/jp/105/statement/index.html",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
@@ -107,7 +107,7 @@
    "id": "kantei_tyoukanpress",
    "name": "首相官邸 官房長官記者会見",
    "source_url": "https://www.kantei.go.jp/jp/tyoukanpress/index.html",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
@@ -141,7 +141,7 @@
    "id": "cao",
    "name": "内閣府",
    "source_url": "https://www.cao.go.jp/press/houdou.html",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
@@ -175,7 +175,7 @@
    "id": "digital",
    "name": "デジタル庁",
    "source_url": "https://www.digital.go.jp/news",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
@@ -209,7 +209,7 @@
    "id": "fsa",
    "name": "金融庁",
    "source_url": "https://www.fsa.go.jp/news/index.html",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
@@ -243,33 +243,33 @@
    "id": "soumu",
    "name": "総務省",
    "source_url": "https://www.soumu.go.jp/menu_news/s-news/index.html",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
-     "title": "第20回衆議院議員選挙区画定審議会",
-     "url": "https://www.soumu.go.jp/main_sosiki/singi/senkyoku/02gyosei14_04000286.html",
-     "date": "2026-12-22"
+     "title": "国際戦略局国際戦略課 非常勤職員採用情報",
+     "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000152.html",
+     "date": "2026-12-23"
     },
     {
-     "title": "情報通信審議会　情報通信技術分科会　電波有効利用委員会（第19回）",
-     "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denpa_yukoriyo/02kiban09_04000756.html",
-     "date": "2026-12-22"
+     "title": "情報流通行政局郵政行政部企画課信書便事業室 非常勤職員採用情報",
+     "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02ryutsu17_04000043.html",
+     "date": "2026-12-23"
     },
     {
-     "title": "藤井総務大臣閣議後記者会見の概要",
-     "url": "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001603.html",
-     "date": "2026-12-22"
+     "title": "国際戦略局技術政策課 非常勤職員採用情報",
+     "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin03_04000647.html",
+     "date": "2026-12-23"
     },
     {
-     "title": "令和7年7月20日執行　参議院議員通常選挙管理執行上問題となった事項",
-     "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000489.html",
-     "date": "2026-12-22"
+     "title": "情報流通行政局総務課 非常勤職員採用情報",
+     "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02ryutsu10_04000015.html",
+     "date": "2026-12-23"
     },
     {
-     "title": "行政書士法施行規則の一部を改正する省令（案）に対する意見募集の結果",
-     "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei01_02000381.html",
-     "date": "2026-12-22"
+     "title": "情報流通行政局放送政策課 非常勤職員採用情報",
+     "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02ryutsu07_04000608.html",
+     "date": "2026-12-23"
     }
    ]
   },
@@ -277,7 +277,7 @@
    "id": "moj",
    "name": "法務省",
    "source_url": "https://www.moj.go.jp/press_index.html",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
@@ -345,7 +345,7 @@
    "id": "mof",
    "name": "財務省",
    "source_url": "https://www.mof.go.jp/news/index.html",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
@@ -379,7 +379,7 @@
    "id": "mext",
    "name": "文部科学省",
    "source_url": "https://www.mext.go.jp/b_menu/news/index.html",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
@@ -413,7 +413,7 @@
    "id": "mhlw",
    "name": "厚生労働省",
    "source_url": "https://www.mhlw.go.jp/stf/houdou/index.html",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
@@ -432,13 +432,13 @@
      "date": "2026-12-22"
     },
     {
-     "title": "令和９年度介護報酬改定に関する審議報告",
-     "url": "https://www.mhlw.go.jp/stf/newpage_78273.html",
+     "title": "第135回労働政策審議会労働条件分科会労災保険部会資料",
+     "url": "https://www.mhlw.go.jp/stf/newpage_78274.html",
      "date": "2026-12-22"
     },
     {
-     "title": "「人口動態統計速報」令和８（2026）年10月分",
-     "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/s2026/10.html",
+     "title": "令和９年度介護報酬改定に関する審議報告",
+     "url": "https://www.mhlw.go.jp/stf/newpage_78273.html",
      "date": "2026-12-22"
     }
    ]
@@ -447,7 +447,7 @@
    "id": "maff",
    "name": "農林水産省",
    "source_url": "https://www.maff.go.jp/j/press/index.html",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
@@ -481,7 +481,7 @@
    "id": "meti",
    "name": "経済産業省",
    "source_url": "https://www.meti.go.jp/press/index.html",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
@@ -515,7 +515,7 @@
    "id": "mlit",
    "name": "国土交通省",
    "source_url": "https://www.mlit.go.jp/report/press/index.html",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
@@ -549,7 +549,7 @@
    "id": "env",
    "name": "環境省",
    "source_url": "https://www.env.go.jp/press/index.html",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
@@ -583,7 +583,7 @@
    "id": "mod",
    "name": "防衛省",
    "source_url": "https://www.mod.go.jp/j/press/news/index.html",
-   "fetched_at": "2026-12-22T14:25:32Z",
+   "fetched_at": "2026-12-22T23:23:05Z",
    "ok": true,
    "items": [
     {
