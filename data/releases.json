@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T23:18:35Z",
+ "generated_at": "2026-12-24T06:28:00Z",
  "companies": [
   {
    "id": "kantei",
    "name": "首相官邸 新着情報",
    "source_url": "https://www.kantei.go.jp/jp/news/index.html",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
     {
@@ -39,7 +39,7 @@
    "id": "kantei_actions",
    "name": "首相官邸 総理の一日",
    "source_url": "https://www.kantei.go.jp/jp/105/actions/index.html",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
     {
@@ -73,7 +73,7 @@
    "id": "kantei_statement",
    "name": "首相官邸 総理の会見・談話",
    "source_url": "https://www.kantei.go.jp/jp/105/statement/index.html",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
     {
@@ -107,9 +107,14 @@
    "id": "kantei_tyoukanpress",
    "name": "首相官邸 官房長官記者会見",
    "source_url": "https://www.kantei.go.jp/jp/tyoukanpress/index.html",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
+    {
+     "title": "午前 冒頭発言なし",
+     "url": "https://www.kantei.go.jp/jp/tyoukanpress/202612/24_a.html",
+     "date": "2026-12-24"
+    },
     {
      "title": "午前 冒頭発言なし",
      "url": "https://www.kantei.go.jp/jp/tyoukanpress/202612/23_a.html",
@@ -129,11 +134,6 @@
      "title": "午前 閣議の概要について",
      "url": "https://www.kantei.go.jp/jp/tyoukanpress/202612/18_a.html",
      "date": "2026-12-18"
-    },
-    {
-     "title": "午後 臨時閣議の概要について 新たな三文書の策定について",
-     "url": "https://www.kantei.go.jp/jp/tyoukanpress/202612/18_p.html",
-     "date": "2026-12-18"
     }
    ]
   },
@@ -141,33 +141,33 @@
    "id": "cao",
    "name": "内閣府",
    "source_url": "https://www.cao.go.jp/press/houdou.html",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
     {
-     "title": "第71回国家戦略特別区域諮問会議",
-     "url": "https://www.chisou.go.jp/tiiki/kokusentoc/shimonkaigi.html",
-     "date": "2026-12-22"
+     "title": "人工知能（AI）技術の利用と消費者問題に関する専門調査会報告書【12月22日付】",
+     "url": "https://www.cao.go.jp/consumer/iinkaikouhyou/2026/houkoku/202612_ai_houkoku.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "2025年度（令和7年度）国民経済計算年次推計（フロー編）",
-     "url": "https://www.esri.cao.go.jp/jp/sna/kakuhou/kakuhou_top.html",
-     "date": "2026-12-22"
+     "title": "人工知能（AI）技術の利用と消費者問題に関する消費者委員会意見【12月23日付】",
+     "url": "https://www.cao.go.jp/consumer/iinkaikouhyou/2026/1223_iken.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "月例経済報告（12月）",
-     "url": "https://www5.cao.go.jp/keizai3/getsurei/getsurei-index.html",
-     "date": "2026-12-21"
+     "title": "第504回消費者委員会本会議【12月23日開催】",
+     "url": "https://www.cao.go.jp/consumer/iinkai/2026/504/shiryou/index.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "第30回規制改革推進会議",
-     "url": "https://www8.cao.go.jp/kisei-kaikaku/kisei/meeting/committee/261218/agenda.html",
-     "date": "2026-12-21"
+     "title": "農薬第二専門調査会（第57回）の開催について（非公開）【1月7日開催】",
+     "url": "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai2_senmon_57.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "社会意識に関する世論調査",
-     "url": "https://survey.gov-online.go.jp",
-     "date": "2026-12-18"
+     "title": "景気動向指数（令和8年10月分速報からの改訂状況）",
+     "url": "https://www.esri.cao.go.jp/jp/stat/di/di.html",
+     "date": "2026-12-24"
     }
    ]
   },
@@ -175,33 +175,33 @@
    "id": "digital",
    "name": "デジタル庁",
    "source_url": "https://www.digital.go.jp/news",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
     {
-     "title": "古川大臣記者会見・臨時記者会見（令和8年12月23日）要旨を掲載しました",
-     "url": "https://www.digital.go.jp/speech/minister-261223-01",
-     "date": "2026-12-23"
+     "title": "AI時代における自動運転車の社会的ルールの在り方検討サブワーキンググループ（第7回）の議事録を掲載しました",
+     "url": "https://www.digital.go.jp/councils/mobility-subworking-group/381811c5-6db7-4cca-82d9-58b059286d5e",
+     "date": "2026-12-24"
     },
     {
-     "title": "古川大臣記者会見（令和8年12月22日）要旨を掲載しました",
-     "url": "https://www.digital.go.jp/speech/minister-261222-01",
-     "date": "2026-12-23"
+     "title": "OSS利活用を通じた政府システムの自律性や経済性の向上を目的としたOSPO (Open Source Program Office)​の概要を掲載しました",
+     "url": "https://www.digital.go.jp/policies/ospo",
+     "date": "2026-12-24"
     },
     {
-     "title": "地方公共団体情報システムの標準化に関する法律第七条第一項に規定する各地方公共団体情報システムに共通する基準のうち全ての地方公共団体情報システムに共通して実装することができる機能の標準を定める命令第四条第二項等の規定に基づき項目定義を定める告示を更新しました",
-     "url": "https://www.digital.go.jp/laws",
-     "date": "2026-12-23"
+     "title": "新卒採用者インタビュー（ベース・レジストリ）を掲載しました",
+     "url": "https://www.digital.go.jp/recruitment/worker-interviews",
+     "date": "2026-12-24"
     },
     {
-     "title": "地方公共団体情報システムの標準化に関する法律第七条第一項に規定する各地方公共団体情報システムに共通する基準のうち電磁的記録において用いられる用語及び符号の相互運用性の確保その他の地方公共団体情報システムに係る互換性の確保に関する標準を定める命令第四条第一項第一号の規定に基づき機能別連携仕様を定める告示を更新しました",
-     "url": "https://www.digital.go.jp/laws",
-     "date": "2026-12-23"
+     "title": "新卒採用 業務説明会「政策テーマ別セミナー：スマホでマイナンバーカード」を掲載しました",
+     "url": "https://www.digital.go.jp/recruitment/recruiting-session",
+     "date": "2026-12-24"
     },
     {
-     "title": "マイナンバーカード・インフォ（民間事業者向け情報）Vol.170 を掲載しました",
-     "url": "https://www.digital.go.jp/policies/mynumber/private-business/info",
-     "date": "2026-12-23"
+     "title": "水道事業等の経営状況に関するダッシュボードを更新しました",
+     "url": "https://www.digital.go.jp/resources/govdashboard/watersupply",
+     "date": "2026-12-24"
     }
    ]
   },
@@ -209,7 +209,7 @@
    "id": "fsa",
    "name": "金融庁",
    "source_url": "https://www.fsa.go.jp/news/index.html",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
     {
@@ -243,33 +243,33 @@
    "id": "soumu",
    "name": "総務省",
    "source_url": "https://www.soumu.go.jp/menu_news/s-news/index.html",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
     {
-     "title": "藤井総務大臣予算折衝・地方財政対策関係記者会見の概要",
-     "url": "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001604.html",
-     "date": "2026-12-23"
+     "title": "情報通信審議会　情報通信技術分科会　電波有効利用委員会　携帯電話等周波数の有効利用に関する検討作業班（第8回）",
+     "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denpa_yukoriyo/keitai_yukoriyo/02kiban14_04001390.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "不適正利用対策に関するワーキンググループ（第19回）",
-     "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/ICT_services/02kiban18_02000541.html",
-     "date": "2026-12-23"
+     "title": "電気通信紛争処理委員会（第267回）",
+     "url": "https://www.soumu.go.jp/main_sosiki/hunso/case/iinkai/02shingi02_04000291.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "統計局総務課 非常勤職員採用情報",
-     "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000133.html",
-     "date": "2026-12-23"
+     "title": "地方公共団体における人材育成に関する研究会（第4回）",
+     "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/chiho_jinzai_ikusei_r08/dai04kai.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "統計局総務課（障害者雇用） 非常勤職員採用情報",
-     "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000132.html",
-     "date": "2026-12-23"
+     "title": "国際電話の不適正利用対策に関する中間取りまとめ（案）についての意見募集",
+     "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban18_01000314.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "統計局総務課 非常勤職員採用情報",
-     "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000131.html",
-     "date": "2026-12-23"
+     "title": "放送事業者におけるガバナンス確保の推進に関する円卓会議（第2回）配布資料",
+     "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/hosojigyosha_governance/02ryutsu09_04000318.html",
+     "date": "2026-12-24"
     }
    ]
   },
@@ -277,7 +277,7 @@
    "id": "moj",
    "name": "法務省",
    "source_url": "https://www.moj.go.jp/press_index.html",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
     {
@@ -345,33 +345,33 @@
    "id": "mof",
    "name": "財務省",
    "source_url": "https://www.mof.go.jp/news/index.html",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
     {
-     "title": "「本邦上場会社の外為法における対内直接投資等事前届出該当性リスト」の更新について",
-     "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/press_release/20261210111417.html",
-     "date": "2026-12-23"
+     "title": "2年利付国債（第492回）の第II非価格競争入札結果（令和8年12月24日入札）",
+     "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261224a.htm",
+     "date": "2026-12-24"
     },
     {
-     "title": "製造たばこの小売定価の認可",
-     "url": "https://www.mof.go.jp/policy/tab_salt/topics/kouriteika.html",
-     "date": "2026-12-23"
+     "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月22日(火曜日))",
+     "url": "https://www.mof.go.jp/public_relations/conference/my20261222.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "Public Policy Review Vol.22, No.4 : Socioeconomic Impacts of Population Aging and Strategic Policy Responses for Promoting Self-Help Effortsに2論文を掲載しました",
-     "url": "https://www.mof.go.jp/insideLink/20261222104918.html",
-     "date": "2026-12-23"
+     "title": "2年利付国債（第492回）の入札結果（令和8年12月24日入札）",
+     "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261224.htm",
+     "date": "2026-12-24"
     },
     {
-     "title": "Public Policy Review Vol.22, No.3 : Japan and Asian Economies: Megadisasters and Resiliencesに1論文を掲載しました",
-     "url": "https://www.mof.go.jp/insideLink/20261222104843.html",
-     "date": "2026-12-23"
+     "title": "AIが雇用・社会に与える影響（「ファイナンス寄稿」）",
+     "url": "https://www.mof.go.jp/insideLink/20261223154513.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "Public Policy Review Vol.22, No.2 : Understanding Japan’s Labor Market: Dynamics, Trends, and Challengesに1論文を掲載しました",
-     "url": "https://www.mof.go.jp/insideLink/20261222104808.html",
-     "date": "2026-12-23"
+     "title": "2年利付国債（第492回）の入札発行（令和8年12月24日入札）",
+     "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261224.htm",
+     "date": "2026-12-24"
     }
    ]
   },
@@ -379,33 +379,33 @@
    "id": "mext",
    "name": "文部科学省",
    "source_url": "https://www.mext.go.jp/b_menu/news/index.html",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
     {
-     "title": "文部科学省研究開発局原子力課非常勤職員（文部科学省調査員）採用のお知らせ（令和9年4月1日付採用予定）",
-     "url": "https://www.mext.go.jp/b_menu/saiyou/hijyoukin/1423086_00181.htm",
+     "title": "業務説明会・職員訪問",
+     "url": "https://www.mext.go.jp/b_menu/saiyou/sougoujimu/setumei/1421199_00009.htm",
      "date": "2026-12-24"
     },
     {
-     "title": "結果の概要-令和7年度子供の学習費調査",
-     "url": "https://www.mext.go.jp/b_menu/toukei/chousa03/gakushuuhi/kekka/k_detail/mext_00003.html",
-     "date": "2026-12-23"
+     "title": "原子力科学技術委員会　原子力研究開発・基盤・人材作業部会（第30回）の開催について",
+     "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu2/100/kaisai/1422732_00033.htm",
+     "date": "2026-12-24"
     },
     {
-     "title": "デジタルな形態を含む教科書の発行・採択等の指針に関する検討会議・第7回議事録",
-     "url": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/206/gijiroku/mext_00003.html",
-     "date": "2026-12-23"
+     "title": "過去の業務説明会",
+     "url": "https://www.mext.go.jp/b_menu/saiyou/sougoujimu/setumei/1421199_00014.htm",
+     "date": "2026-12-24"
     },
     {
-     "title": "令和8年度サキドリフォーラムについて",
-     "url": "https://www.mext.go.jp/a_menu/shotou/kenkyu/mext_03697.html",
-     "date": "2026-12-23"
+     "title": "今後の学校における医療的ケアの在り方に関する有識者会議（第3回）の開催について",
+     "url": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/213/1418128_00003.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "中央教育審議会大学分科会（第195回）の配付資料を掲載しました",
-     "url": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo4/siryo/mext_00017.html",
-     "date": "2026-12-23"
+     "title": "学校安全の推進に関する有識者会議（令和8年度）第3回　配付資料",
+     "url": "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/047/siryo/1412213_00020.htm",
+     "date": "2026-12-24"
     }
    ]
   },
@@ -413,33 +413,33 @@
    "id": "mhlw",
    "name": "厚生労働省",
    "source_url": "https://www.mhlw.go.jp/stf/houdou/index.html",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
     {
-     "title": "労働政策審議会建議「中小企業退職金共済制度の見直しについて」について",
-     "url": "https://www.mhlw.go.jp/stf/newpage_78148.html",
-     "date": "2026-12-23"
+     "title": "令和８年度地域医療介護総合確保基金（医療分）の第２回内示について",
+     "url": "https://www.mhlw.go.jp/stf/newpage_78309.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "第11回匿名感染症関連情報の第三者提供に関する小委員会（持ち回り）を開催しました",
-     "url": "https://www.mhlw.go.jp/stf/newpage_78311.html",
-     "date": "2026-12-23"
+     "title": "第282回社会保障審議会介護給付費分科会（Web会議）を開催します",
+     "url": "https://www.mhlw.go.jp/stf/newpage_78247.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "医療関係職種の安定的な養成・確保に関する検討会：中間とりまとめ",
-     "url": "https://www.mhlw.go.jp/stf/newpage_78305.html",
-     "date": "2026-12-23"
+     "title": "令和８年上半期雇用動向調査結果の概況",
+     "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/koyou/doukou/27-1/index.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "委託事業に係る不正アクセスによる個人情報の漏えいのおそれについて",
-     "url": "https://www.mhlw.go.jp/stf/newpage_78189.html",
-     "date": "2026-12-23"
+     "title": "令和８年労働組合基礎調査の概況",
+     "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/roushi/kiso/26/index.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "介護給付費等実態統計月報（令和８（2026）年９月審査分）",
-     "url": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/2026/09.html",
-     "date": "2026-12-23"
+     "title": "令和７年度「高齢者虐待の防止、高齢者の養護者に対する支援等に関する法律」に基づく対応状況等に関する調査結果",
+     "url": "https://www.mhlw.go.jp/stf/newpage_78135.html",
+     "date": "2026-12-24"
     }
    ]
   },
@@ -447,33 +447,33 @@
    "id": "maff",
    "name": "農林水産省",
    "source_url": "https://www.maff.go.jp/j/press/index.html",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
+    {
+     "title": "フォーラム「みんなでつくる未来の農山漁村」を開催します！",
+     "url": "https://www.maff.go.jp/j/press/nousin/nousei/261224.html",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "第20回「みどりの食料システム戦略本部」の開催について",
+     "url": "https://www.maff.go.jp/j/press/kanbo/b_kankyo/261224.html",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "第2回「農林水産省地域計画推進本部」の開催について",
+     "url": "https://www.maff.go.jp/j/press/keiei/seisaku/261224.html",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "「稲庭うどん」をはじめとする4産品を、地理的表示（GI）として登録",
+     "url": "https://www.maff.go.jp/j/press/yusyutu_kokusai/chizai/261224.html",
+     "date": "2026-12-24"
+    },
     {
      "title": "2027年の恵方巻きロス削減に取り組む事業者の募集を開始！",
      "url": "https://www.maff.go.jp/j/press/shokuhin/recycle/261223.html",
      "date": "2026-12-23"
-    },
-    {
-     "title": "令和8砂糖年度の「砂糖及び異性化糖の需給見通し」について",
-     "url": "https://www.maff.go.jp/j/press/nousan/chiiki/261223.html",
-     "date": "2026-12-23"
-    },
-    {
-     "title": "インバウンド拡大に取り組む地方公共団体の支援対象地域（第2期）を決定しました。",
-     "url": "https://www.maff.go.jp/j/press/shokuhin/wasyoku/261223.html",
-     "date": "2026-12-23"
-    },
-    {
-     "title": "愛知県豊橋市で発生した高病原性鳥インフルエンザ（国内3例目、4例目）に係る移動制限の解除について",
-     "url": "https://www.maff.go.jp/j/press/syouan/douei/261223.html",
-     "date": "2026-12-23"
-    },
-    {
-     "title": "茨城県における豚熱の患畜の確認（国内111例目）及び「農林水産省豚熱・アフリカ豚熱防疫対策本部」の持ち回り開催について",
-     "url": "https://www.maff.go.jp/j/press/syouan/douei/261222.html",
-     "date": "2026-12-22"
     }
    ]
   },
@@ -481,9 +481,24 @@
    "id": "meti",
    "name": "経済産業省",
    "source_url": "https://www.meti.go.jp/press/index.html",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
+    {
+     "title": "「経済安全保障経営ガイドライン」及び「技術流出対策ガイダンス」を改訂しました",
+     "url": "https://www.meti.go.jp/press/2026/12/20261224003.html",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "「健康経営を経営・人材戦略につなげる実践の手引き－企業価値創造に向けて－」を策定しました",
+     "url": "https://www.meti.go.jp/press/2026/12/20261224004.html",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "「省エネコミュニケーション・ランキング制度」の評価結果を発表します",
+     "url": "https://www.meti.go.jp/press/2026/12/20261224001.html",
+     "date": "2026-12-24"
+    },
     {
      "title": "「令和8年熊本地震復興支援投資事業有限責任組合」が設立されました",
      "url": "https://www.meti.go.jp/press/2026/12/20261223001.html",
@@ -493,21 +508,6 @@
      "title": "電力・ガス取引監視等委員会ウェブサイトへの不正アクセスによる個人情報の漏えいの可能性について",
      "url": "https://www.meti.go.jp/press/2026/12/20261222004.html",
      "date": "2026-12-22"
-    },
-    {
-     "title": "産業構造審議会 通商・貿易分科会 安全保障貿易管理小委員会において「中間報告」を取りまとめました",
-     "url": "https://www.meti.go.jp/press/2026/12/20261222002.html",
-     "date": "2026-12-22"
-    },
-    {
-     "title": "革新的なサイバーセキュリティ技術を開拓するコンテスト「NEDO Challenge, Cybersecurity Innovation」の公募を開始しました",
-     "url": "https://www.meti.go.jp/press/2026/12/20261222006.html",
-     "date": "2026-12-22"
-    },
-    {
-     "title": "電気工事士法施行令の一部を改正する政令が閣議決定されました",
-     "url": "https://www.meti.go.jp/press/2026/12/20261222003.html",
-     "date": "2026-12-22"
     }
    ]
   },
@@ -515,33 +515,33 @@
    "id": "mlit",
    "name": "国土交通省",
    "source_url": "https://www.mlit.go.jp/report/press/index.html",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
     {
-     "title": "令和６年度建設副産物実態調査結果について〜 建設廃棄物の再資源化・縮減率は約97％ 〜",
-     "url": "https://www.mlit.go.jp/report/press/sogo03_hh_000393.html",
-     "date": "2026-12-23"
+     "title": "内航船舶輸送統計月報の概要（令和8年9月分）",
+     "url": "https://www.mlit.go.jp/report/press/joho05_hh_000932.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "『「技術者の束」による支援事例集』を作成〜インフラマネジメントにおける自治体への支援を強化〜",
-     "url": "https://www.mlit.go.jp/report/press/sogo03_hh_000392.html",
-     "date": "2026-12-23"
+     "title": "「第10回ＪＡＰＡＮコンストラクション国際賞」 募集開始！〜「質の高いインフラ」を象徴するプロジェクトや企業等を表彰します〜",
+     "url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo03_hh_000001_00148.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "第６回「建設分野の外国人材育成・確保あり方検討会」を開催！〜外国人材の中長期的なキャリア等について検討します〜",
-     "url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo03_hh_000001_00150.html",
-     "date": "2026-12-23"
+     "title": "GREEN×EXPO 2027の会場を教育版マインクラフトで再現！〜開幕前の博覧会会場を、ゲームの世界で散策しよう〜",
+     "url": "https://www.mlit.go.jp/report/press/toshi03_hh_000231.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "マチミチstudy現地勉強会in今治を開催します！〜官民連携により実現する「歩くが選ばれるまちづくり」を体感しよう！〜",
-     "url": "https://www.mlit.go.jp/report/press/toshi09_hh_000148.html",
-     "date": "2026-12-23"
+     "title": "大雪に対する国土交通省発表",
+     "url": "https://www.mlit.go.jp/report/press/mizukokudo06_hh_000368.html",
+     "date": "2026-12-24"
     },
     {
-     "title": "気候変動を考慮して最上川水系、赤川水系、紀の川水系及び川内川水系の長期計画を変更しました〜流域治水の観点も踏まえた河川整備基本方針の見直し〜",
-     "url": "https://www.mlit.go.jp/report/press/mizukokudo03_hh_001379.html",
-     "date": "2026-12-23"
+     "title": "西日本旅客鉄道株式会社の旅客運賃等の上限の変更及び設定に関するパブリックコメントを実施します",
+     "url": "https://www.mlit.go.jp/report/press/tetsudo02_hh_000224.html",
+     "date": "2026-12-24"
     }
    ]
   },
@@ -549,33 +549,33 @@
    "id": "env",
    "name": "環境省",
    "source_url": "https://www.env.go.jp/press/index.html",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
+    {
+     "title": "令和８年度プラスチック・スマートシンポジウム×ネットワーキングイベント「地域から広がる実践モデルと官民共創ネットワーク」の開催について",
+     "url": "https://www.env.go.jp/press/press_05983.html",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "令和８年度 2030生物多様性枠組実現日本会議（J-GBF）地域連携フォーラム及び行動変容ワーキンググループの合同開催について",
+     "url": "https://www.env.go.jp/press/press_05971.html",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "「環境影響評価法の経過措置に係る書類であってその作成の根拠が条例又は地方公共団体に係る行政指導等であるものを指定する件」の公布について",
+     "url": "https://www.env.go.jp/press/press_05958.html",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "デコ活応援団第23回会合の開催結果について",
+     "url": "https://www.env.go.jp/press/press_05939.html",
+     "date": "2026-12-24"
+    },
     {
      "title": "廃棄物の処理及び清掃に関する法律施行規則及び平成二十三年三月十一日に発生した東北地方太平洋沖地震に伴う原子力発電所の事故により放出された放射性物質による環境の汚染への対処に関する特別措置法施行規則の一部を改正する省令の公布等について",
      "url": "https://www.env.go.jp/press/press_05967.html",
      "date": "2026-12-23"
-    },
-    {
-     "title": "福島の環境再生に向けた復興再生土の利用等の環境省の取組についてのパネルディスカッションについて",
-     "url": "https://www.env.go.jp/press/press_05988.html",
-     "date": "2026-12-22"
-    },
-    {
-     "title": "（仮称）串間南部風力発電所に係る環境影響評価準備書に対する環境大臣意見の提出について",
-     "url": "https://www.env.go.jp/press/press_05974.html",
-     "date": "2026-12-22"
-    },
-    {
-     "title": "「第11回 エコ・ファースト シンポジウム」の開催について",
-     "url": "https://www.env.go.jp/press/press_05952.html",
-     "date": "2026-12-22"
-    },
-    {
-     "title": "再生資源供給サプライチェーンの強靱化に関する検討会の取りまとめについて",
-     "url": "https://www.env.go.jp/press/press_05969.html",
-     "date": "2026-12-22"
     }
    ]
   },
@@ -583,7 +583,7 @@
    "id": "mod",
    "name": "防衛省",
    "source_url": "https://www.mod.go.jp/j/press/news/index.html",
-   "fetched_at": "2026-12-23T23:18:35Z",
+   "fetched_at": "2026-12-24T06:28:00Z",
    "ok": true,
    "items": [
     {
