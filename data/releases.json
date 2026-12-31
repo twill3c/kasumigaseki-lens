@@ -1,13 +1,18 @@
 {
- "generated_at": "2026-12-31T06:56:54Z",
+ "generated_at": "2026-12-31T20:00:50Z",
  "companies": [
   {
    "id": "kantei",
    "name": "首相官邸 新着情報",
    "source_url": "https://www.kantei.go.jp/jp/news/index.html",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
+    {
+     "title": "高市内閣総理大臣　令和９年　年頭所感",
+     "url": "https://www.kantei.go.jp/jp/105/statement/2027/0101nentou.html",
+     "date": "2027-01-01"
+    },
     {
      "title": "高市総理は日本取引所グループ大納会に出席しました",
      "url": "https://www.kantei.go.jp/jp/105/actions/202612/30dainoukai.html",
@@ -27,11 +32,6 @@
      "title": "高市総理は髙階新国務大臣に対して辞令交付を行いました",
      "url": "https://www.kantei.go.jp/jp/105/actions/202612/28daijin_ninmei.html",
      "date": "2026-12-28"
-    },
-    {
-     "title": "高市内閣この一年",
-     "url": "https://www.kantei.go.jp/jp/headline/takaichi1nen/index.html",
-     "date": "2026-12-28"
     }
    ]
   },
@@ -39,7 +39,7 @@
    "id": "kantei_actions",
    "name": "首相官邸 総理の一日",
    "source_url": "https://www.kantei.go.jp/jp/105/actions/index.html",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
     {
@@ -73,9 +73,14 @@
    "id": "kantei_statement",
    "name": "首相官邸 総理の会見・談話",
    "source_url": "https://www.kantei.go.jp/jp/105/statement/index.html",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
+    {
+     "title": "高市内閣総理大臣 令和９年 年頭所感",
+     "url": "https://www.kantei.go.jp/jp/105/statement/2027/0101nentou.html",
+     "date": "2027-01-01"
+    },
     {
      "title": "米国によるキューバへの攻撃等についての会見",
      "url": "https://www.kantei.go.jp/jp/105/statement/2026/1228kaiken2.html",
@@ -95,11 +100,6 @@
      "title": "経団連審議員会 高市総理ビデオメッセージ",
      "url": "https://www.kantei.go.jp/jp/105/discourse/20261224message.html",
      "date": "2026-12-24"
-    },
-    {
-     "title": "第２２２回臨時国会閉会等についての会見",
-     "url": "https://www.kantei.go.jp/jp/105/statement/2026/1223kaiken2.html",
-     "date": "2026-12-23"
     }
    ]
   },
@@ -107,7 +107,7 @@
    "id": "kantei_tyoukanpress",
    "name": "首相官邸 官房長官記者会見",
    "source_url": "https://www.kantei.go.jp/jp/tyoukanpress/index.html",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
     {
@@ -141,7 +141,7 @@
    "id": "cao",
    "name": "内閣府",
    "source_url": "https://www.cao.go.jp/press/houdou.html",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
     {
@@ -175,7 +175,7 @@
    "id": "digital",
    "name": "デジタル庁",
    "source_url": "https://www.digital.go.jp/news",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
     {
@@ -209,9 +209,14 @@
    "id": "fsa",
    "name": "金融庁",
    "source_url": "https://www.fsa.go.jp/news/index.html",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
+    {
+     "title": "年末年始におけるサイバーセキュリティ対策の徹底について公表しました。",
+     "url": "https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html",
+     "date": "2026-12-28"
+    },
     {
      "title": "経営強化計画等の変更承認について公表しました。",
      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html",
@@ -231,11 +236,6 @@
      "title": "その他,Japan Weeks 2026における講演資料を公表しました。",
      "url": "https://www.fsa.go.jp/common/conference/danwa/index_kouen.html",
      "date": "2026-12-28"
-    },
-    {
-     "title": "外国監査法人等の廃業等の届出について公表しました。",
-     "url": "https://www.fsa.go.jp/news/r8/sonota/20261228/20261228.html",
-     "date": "2026-12-28"
     }
    ]
   },
@@ -243,9 +243,14 @@
    "id": "soumu",
    "name": "総務省",
    "source_url": "https://www.soumu.go.jp/menu_news/s-news/index.html",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
+    {
+     "title": "統計トピックスNo.150「未（ひつじ）年生まれ」と「新成人」の人口",
+     "url": "https://www.soumu.go.jp/menu_news/s-news/01toukei03_01000144.html",
+     "date": "2026-12-31"
+    },
     {
      "title": "政治資金規正法に基づく政治団体の届出事項の異動の届出",
      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei17_02000286.html",
@@ -265,11 +270,6 @@
      "title": "政治資金規正法に基づく政治団体の届出事項の異動の届出",
      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei17_02000285.html",
      "date": "2026-12-28"
-    },
-    {
-     "title": "令和8年度特定地域づくり事業推進交付金の交付決定",
-     "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei08_02000338.html",
-     "date": "2026-12-28"
     }
    ]
   },
@@ -277,7 +277,7 @@
    "id": "moj",
    "name": "法務省",
    "source_url": "https://www.moj.go.jp/press_index.html",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
     {
@@ -345,7 +345,7 @@
    "id": "mof",
    "name": "財務省",
    "source_url": "https://www.mof.go.jp/news/index.html",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
     {
@@ -379,7 +379,7 @@
    "id": "mext",
    "name": "文部科学省",
    "source_url": "https://www.mext.go.jp/b_menu/news/index.html",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
     {
@@ -413,7 +413,7 @@
    "id": "mhlw",
    "name": "厚生労働省",
    "source_url": "https://www.mhlw.go.jp/stf/houdou/index.html",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
     {
@@ -447,7 +447,7 @@
    "id": "maff",
    "name": "農林水産省",
    "source_url": "https://www.maff.go.jp/j/press/index.html",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
     {
@@ -481,7 +481,7 @@
    "id": "meti",
    "name": "経済産業省",
    "source_url": "https://www.meti.go.jp/press/index.html",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
     {
@@ -515,7 +515,7 @@
    "id": "mlit",
    "name": "国土交通省",
    "source_url": "https://www.mlit.go.jp/report/press/index.html",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
     {
@@ -534,7 +534,7 @@
    "id": "env",
    "name": "環境省",
    "source_url": "https://www.env.go.jp/press/index.html",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
     {
@@ -568,7 +568,7 @@
    "id": "mod",
    "name": "防衛省",
    "source_url": "https://www.mod.go.jp/j/press/news/index.html",
-   "fetched_at": "2026-12-31T06:56:54Z",
+   "fetched_at": "2026-12-31T20:00:50Z",
    "ok": true,
    "items": [
     {
